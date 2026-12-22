@@ -62,3 +62,4 @@ Set the Mix knob low from day one, around 25 to 30 percent, and leave it there u
 Valhalla Shimmer is a product of Valhalla DSP. This page is an independent write up and is not affiliated with or endorsed by the vendor. Product names and trademarks belong to their respective owners.
 
 <!-- m:ad3cc4396c -->
+
